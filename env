@@ -1,0 +1,5 @@
+OBUS_BASE_URL=https://api-coreprod-cluster6.obus.com.tr/api
+OBUS_AUTH_BASIC_WEB=Basic bXVoYXNlYmU6SGFrYW5hcmFzNzY3Ni4=
+OBUS_PARTNER_CODE=ARAS
+OBUS_LANGUAGE=tr-TR
+FORCE_WEB_AUTH=true
